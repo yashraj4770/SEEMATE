@@ -1,0 +1,41 @@
+2025-05-04 16:07:35 [DEBUG] VoiceCycler: Logger initialized.
+2025-05-04 16:07:36 [INFO] VoiceCycler: TTS Engine initialized (rate=150, volume=1.0)
+2025-05-04 16:07:36 [INFO] VoiceCycler: Created new CSV file with header: interactions.csv
+2025-05-04 16:07:36 [DEBUG] VoiceCycler: Signal handlers installed for SIGINT/SIGTERM.
+2025-05-04 16:07:36 [INFO] VoiceCycler: Calibrating microphone for ambient noise (0.8s)...
+2025-05-04 16:07:36 [INFO] VoiceCycler: Ambient noise calibration complete.
+2025-05-04 16:07:36 [INFO] VoiceCycler: VoiceCycler starting up.
+2025-05-04 16:07:36 [INFO] VoiceCycler: Background listening started.
+2025-05-04 16:07:36 [DEBUG] VoiceCycler: Starting processing loop.
+2025-05-04 16:07:40 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:44 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:47 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:48 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:52 [DEBUG] VoiceCycler: Recognized (attempt 1): so i like whenever i will tell
+2025-05-04 16:07:53 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:56 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:07:57 [WARNING] VoiceCycler: Could not understand audio.
+2025-05-04 16:07:58 [DEBUG] VoiceCycler: Recognized (attempt 1): who is he
+2025-05-04 16:07:58 [DEBUG] VoiceCycler: Cycle index: 0 → 'Vaibhav'
+2025-05-04 16:07:58 [INFO] VoiceCycler: Trigger phrase detected. Replying with 'Vaibhav'.
+2025-05-04 16:07:58 [INFO] VoiceCycler: TTS speaking: Vaibhav
+2025-05-04 16:07:58 [DEBUG] VoiceCycler: Logged CSV row: [2025-05-04T16:07:58.263420, who is he, Vaibhav]
+2025-05-04 16:07:58 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:03 [WARNING] VoiceCycler: Could not understand audio.
+2025-05-04 16:08:03 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:04 [WARNING] VoiceCycler: Could not understand audio.
+2025-05-04 16:08:05 [DEBUG] VoiceCycler: Recognized (attempt 1): icc t20 ranking of money basically capture the frames
+2025-05-04 16:08:06 [DEBUG] VoiceCycler: Recognized (attempt 1): i will be giving a voice output him like who is he
+2025-05-04 16:08:06 [DEBUG] VoiceCycler: Cycle index: 1 → 'Manas'
+2025-05-04 16:08:06 [INFO] VoiceCycler: Trigger phrase detected. Replying with 'Manas'.
+2025-05-04 16:08:06 [DEBUG] VoiceCycler: Logged CSV row: [2025-05-04T16:08:06.733413, i will be giving a voice output him like who is he, Manas]
+2025-05-04 16:08:08 [DEBUG] VoiceCycler: Recognized (attempt 1): so he said vaibhav if you are seeing my screen is written on the terminal like he had the milina
+2025-05-04 16:08:09 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:12 [DEBUG] VoiceCycler: Recognized (attempt 1): identify vaibhav lake is vaibhav in front of it so secondary when a place at
+2025-05-04 16:08:14 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:16 [DEBUG] VoiceCycler: Recognized (attempt 1): my demat manas and tell me who is
+2025-05-04 16:08:20 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:23 [DEBUG] VoiceCycler: Recognized (attempt 1): it already activate and
+2025-05-04 16:08:25 [DEBUG] VoiceCycler: Audio snippet queued.
+2025-05-04 16:08:28 [DEBUG] VoiceCycler: Recognized (attempt 1): basically identify ourselves as we store our
+2025-05-04 16:08:30 [DEBUG] VoiceCycler: Audio snippet queued.
